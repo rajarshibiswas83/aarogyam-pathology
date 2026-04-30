@@ -5,113 +5,140 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <style>
-body {
-  margin:0;
-  font-family: Arial;
-  background:#0B0F1A;
-  color:#fff;
-  text-align:center;
-}
-
+body {margin:0;font-family:'Segoe UI',sans-serif;background:#0B0F1A;color:#fff;}
 .hero {
-  padding:60px;
-  background:linear-gradient(#0B0F1A,#111827);
+  padding:100px 20px;
+  text-align:center;
+  background:url('https://images.unsplash.com/photo-1588776814546-ec7e1c1a0f34') center/cover;
 }
-
-h1 {font-size:36px;}
-
+.hero h1 {font-size:48px;}
 .btn {
   padding:12px 25px;
-  border-radius:25px;
+  border-radius:30px;
   text-decoration:none;
-  margin:5px;
+  margin:10px;
   display:inline-block;
 }
+.primary {background:#1E90FF;color:white;}
+.outline {border:1px solid #1E90FF;color:#1E90FF;}
 
-.primary {
-  background:#1E90FF;
-  color:#fff;
-}
+.section {padding:60px;text-align:center;}
 
-.outline {
-  border:1px solid #1E90FF;
-  color:#1E90FF;
-}
-
-.section {
-  padding:40px;
-}
-
+.grid {display:flex;flex-wrap:wrap;justify-content:center;}
 .card {
   background:#111827;
-  margin:10px;
-  padding:20px;
-  border-radius:10px;
+  margin:15px;
+  padding:25px;
+  border-radius:15px;
+  width:260px;
+  transition:0.3s;
 }
+.card:hover {
+  transform:translateY(-8px);
+  box-shadow:0 0 20px #1E90FF;
+}
+
+/* comparison */
+table {
+  width:90%;
+  margin:auto;
+  border-collapse:collapse;
+}
+th, td {
+  border:1px solid #333;
+  padding:12px;
+}
+th {background:#1E90FF;}
 
 .footer {
   background:#111827;
-  padding:30px;
+  padding:40px;
 }
 </style>
+
 </head>
 
 <body>
 
 <div class="hero">
 <h2>AAROGYAM PATHOLOGY</h2>
-<h1>Blood Test at Home in Agartala</h1>
-<p>Free Home Collection | Fast Reports | Trusted Lab</p>
+<h1>Advanced Diagnostic Services in Agartala</h1>
+<p>Free Home Collection | Fast Reports | Trusted Labs</p>
 
-<a href="https://wa.me/916909395241" class="btn primary">Book on WhatsApp</a>
+<a href="https://wa.me/916909395241" class="btn primary">Book Now</a>
 <a href="tel:+916909395241" class="btn outline">Call Now</a>
 </div>
 
 <div class="section">
 <h2>Our Services</h2>
-
-<div class="card">Blood Test (CBC, Sugar)</div>
-<div class="card">Thyroid Profile (T3, T4, TSH)</div>
-<div class="card">Diabetes Test (HbA1c)</div>
-<div class="card">Liver Function Test</div>
-<div class="card">Kidney Function Test</div>
+<div class="grid">
+<div class="card">Blood Test</div>
+<div class="card">Thyroid Profile</div>
+<div class="card">Diabetes</div>
+<div class="card">Liver Function</div>
+<div class="card">Kidney Function</div>
 <div class="card">Full Body Checkup</div>
-
+</div>
 </div>
 
 <div class="section">
-<h2>Health Packages</h2>
+<h2>Compare Labs</h2>
+<table>
+<tr>
+<th>Service</th>
+<th>Aarogyam</th>
+<th>LalPath</th>
+<th>Thyrocare</th>
+<th>Agilus</th>
+</tr>
+<tr>
+<td>Home Collection</td>
+<td>✔ Free</td>
+<td>✔ Paid</td>
+<td>✔</td>
+<td>✔</td>
+</tr>
+<tr>
+<td>Price</td>
+<td>Affordable</td>
+<td>High</td>
+<td>Medium</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Report Speed</td>
+<td>Fast</td>
+<td>Fast</td>
+<td>Fast</td>
+<td>Fast</td>
+</tr>
+</table>
+</div>
 
-<div class="card">Basic Care – CBC + Sugar + Urine</div>
-<div class="card">Diabetes Care – Fasting + PP + HbA1c</div>
-<div class="card">Full Body Advanced – LFT + KFT + Lipid</div>
-
+<div class="section">
+<h2>Free Home Sample Collection 🚗</h2>
+<p>Get tested from home with safe and hygienic process.</p>
 </div>
 
 <div class="section">
 <h2>Why Choose Us</h2>
-
+<div class="grid">
 <div class="card">Accurate Reports</div>
 <div class="card">Fast Service</div>
-<div class="card">Free Home Collection</div>
-<div class="card">Trusted Partner Labs</div>
-
+<div class="card">Trusted Network</div>
+<div class="card">Affordable Pricing</div>
+</div>
 </div>
 
 <div class="section">
-<h2>Contact Us</h2>
-
-<p>📞 +91 6909395241</p>
-<p>🕒 7 AM – 9 PM</p>
-<p>📍 Ramnagar Road No. 2, Agartala</p>
-
+<h2>Book Your Test</h2>
+<a href="https://wa.me/916909395241" class="btn primary">Book on WhatsApp</a>
 </div>
 
 <div class="footer">
-<h2>Book Your Test Today</h2>
-
-<a href="https://wa.me/916909395241" class="btn primary">Book Now</a>
-
+<h2>Contact</h2>
+<p>📞 6909395241</p>
+<p>Agartala, Tripura</p>
 </div>
 
 </body>
