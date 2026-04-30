@@ -5,90 +5,175 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <style>
-body {margin:0;font-family:'Segoe UI',sans-serif;background:#0B0F1A;color:#fff;}
-.hero {
-  padding:100px 20px;
-  text-align:center;
-  background:url('https://images.unsplash.com/photo-1588776814546-ec7e1c1a0f34') center/cover;
+body {
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg,#0B0F1A,#111827);
+  color:#fff;
 }
-.hero h1 {font-size:48px;}
+
+/* HEADER */
+.header {
+  position:sticky;
+  top:0;
+  background:rgba(0,0,0,0.5);
+  backdrop-filter: blur(10px);
+  display:flex;
+  justify-content:space-between;
+  padding:15px 30px;
+  z-index:100;
+}
+.header a {
+  color:#fff;
+  text-decoration:none;
+  margin:0 10px;
+}
+
+/* HERO */
+.hero {
+  text-align:center;
+  padding:120px 20px;
+}
+.hero h1 {
+  font-size:52px;
+  background: linear-gradient(#1E90FF,#00E5FF);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+/* BUTTON */
 .btn {
   padding:12px 25px;
   border-radius:30px;
-  text-decoration:none;
   margin:10px;
   display:inline-block;
+  text-decoration:none;
+  transition:0.3s;
 }
-.primary {background:#1E90FF;color:white;}
-.outline {border:1px solid #1E90FF;color:#1E90FF;}
+.primary {
+  background:#1E90FF;
+  color:#fff;
+  box-shadow:0 0 10px #1E90FF;
+}
+.primary:hover {
+  box-shadow:0 0 25px #1E90FF;
+}
 
-.section {padding:60px;text-align:center;}
+/* SECTION */
+.section {
+  padding:80px 20px;
+  text-align:center;
+}
 
-.grid {display:flex;flex-wrap:wrap;justify-content:center;}
+/* GLASS CARD */
 .card {
-  background:#111827;
-  margin:15px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(15px);
+  border-radius:20px;
   padding:25px;
-  border-radius:15px;
+  margin:15px;
   width:260px;
+  display:inline-block;
   transition:0.3s;
 }
 .card:hover {
-  transform:translateY(-8px);
-  box-shadow:0 0 20px #1E90FF;
+  transform:translateY(-10px);
+  box-shadow:0 0 25px #1E90FF;
 }
 
-/* comparison */
+/* GRID */
+.grid {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+/* TRUST */
+.trust {
+  display:flex;
+  justify-content:space-around;
+  padding:50px;
+}
+
+/* TABLE */
 table {
   width:90%;
   margin:auto;
   border-collapse:collapse;
 }
 th, td {
-  border:1px solid #333;
   padding:12px;
+  border:1px solid #333;
 }
 th {background:#1E90FF;}
 
+/* FOOTER */
 .footer {
-  background:#111827;
   padding:40px;
+  text-align:center;
+  background:#111827;
 }
 </style>
-
 </head>
 
 <body>
 
-<div class="hero">
-<h2>AAROGYAM PATHOLOGY</h2>
-<h1>Advanced Diagnostic Services in Agartala</h1>
-<p>Free Home Collection | Fast Reports | Trusted Labs</p>
-
-<a href="https://wa.me/916909395241" class="btn primary">Book Now</a>
-<a href="tel:+916909395241" class="btn outline">Call Now</a>
+<!-- HEADER -->
+<div class="header">
+<div><b>AAROGYAM</b></div>
+<div>
+<a href="#">Home</a>
+<a href="#">Packages</a>
+<a href="#">Contact</a>
+</div>
 </div>
 
+<!-- HERO -->
+<div class="hero">
+<h1>Book Blood Tests at Home</h1>
+<p>Agartala | Free Collection | Fast Reports</p>
+
+<a href="https://wa.me/916909395241" class="btn primary">Book Now</a>
+</div>
+
+<!-- TRUST -->
+<div class="trust">
+<div>✔ 5000+ Tests</div>
+<div>✔ Trusted Labs</div>
+<div>✔ Fast Reports</div>
+</div>
+
+<!-- PACKAGES -->
+<div class="section">
+<h2>Popular Packages</h2>
+<div class="grid">
+<div class="card">Basic Care<br>₹499</div>
+<div class="card">Diabetes Package<br>₹699</div>
+<div class="card">Full Body Checkup<br>₹999</div>
+</div>
+</div>
+
+<!-- SERVICES -->
 <div class="section">
 <h2>Our Services</h2>
 <div class="grid">
 <div class="card">Blood Test</div>
-<div class="card">Thyroid Profile</div>
+<div class="card">Thyroid</div>
 <div class="card">Diabetes</div>
-<div class="card">Liver Function</div>
-<div class="card">Kidney Function</div>
-<div class="card">Full Body Checkup</div>
+<div class="card">Liver</div>
+<div class="card">Kidney</div>
+<div class="card">Vitamin Tests</div>
 </div>
 </div>
 
+<!-- COMPARISON -->
 <div class="section">
-<h2>Compare Labs</h2>
+<h2>Why Choose Aarogyam</h2>
 <table>
 <tr>
-<th>Service</th>
+<th>Feature</th>
 <th>Aarogyam</th>
 <th>LalPath</th>
-<th>Thyrocare</th>
 <th>Agilus</th>
 </tr>
 <tr>
@@ -96,18 +181,15 @@ th {background:#1E90FF;}
 <td>✔ Free</td>
 <td>✔ Paid</td>
 <td>✔</td>
-<td>✔</td>
 </tr>
 <tr>
 <td>Price</td>
 <td>Affordable</td>
 <td>High</td>
 <td>Medium</td>
-<td>Medium</td>
 </tr>
 <tr>
-<td>Report Speed</td>
-<td>Fast</td>
+<td>Speed</td>
 <td>Fast</td>
 <td>Fast</td>
 <td>Fast</td>
@@ -115,28 +197,15 @@ th {background:#1E90FF;}
 </table>
 </div>
 
+<!-- CTA -->
 <div class="section">
-<h2>Free Home Sample Collection 🚗</h2>
-<p>Get tested from home with safe and hygienic process.</p>
-</div>
-
-<div class="section">
-<h2>Why Choose Us</h2>
-<div class="grid">
-<div class="card">Accurate Reports</div>
-<div class="card">Fast Service</div>
-<div class="card">Trusted Network</div>
-<div class="card">Affordable Pricing</div>
-</div>
-</div>
-
-<div class="section">
-<h2>Book Your Test</h2>
+<h2>Free Home Collection 🚗</h2>
+<p>Book from home easily</p>
 <a href="https://wa.me/916909395241" class="btn primary">Book on WhatsApp</a>
 </div>
 
+<!-- FOOTER -->
 <div class="footer">
-<h2>Contact</h2>
 <p>📞 6909395241</p>
 <p>Agartala, Tripura</p>
 </div>
